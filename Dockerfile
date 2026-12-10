@@ -1,6 +1,6 @@
 # Official multi-platform Python 3.12 / Debian 13 image index, verified 2026-11-12.
 # Review this digest and the minimum security package version together on updates.
-FROM python:3.12-slim-trixie@sha256:5e2bdb1b0d542d5039cffb8181c65930093949194a65c365dfb1b0fe13a4fa5b AS patched-base
+FROM python:3.13-slim-trixie@sha256:168d3a5d10f2152f8e8d77b6843ac82c22a846cfefeef7afdf9aa630404e82a7 AS patched-base
 # DSA-6613-1: do not silently build against the older zlib in the pinned base.
 # APT verifies signed Debian metadata and package hashes with the image keyring.
 RUN test -r /usr/share/keyrings/debian-archive-keyring.pgp \
